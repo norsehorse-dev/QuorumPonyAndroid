@@ -1,0 +1,8 @@
+Initial release.
+
+• Split a secret into 2–16 printable cards (Shamir K-of-N over GF(2^8))
+• Recover by scanning card QR codes or typing codes by hand
+• Check a card is intact without rebuilding the secret
+• Export all cards as a printable PDF
+• Optional biometric/device-credential lock
+• Six languages, fully offline — no network permission

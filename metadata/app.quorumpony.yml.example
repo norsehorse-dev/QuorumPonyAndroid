@@ -1,6 +1,3 @@
-# Starting point for the fdroiddata merge request (metadata/app.quorumpony.yml).
-# Submit an RFP first: https://gitlab.com/fdroid/rfp/-/issues
-# Docs: https://f-droid.org/en/docs/Build_Metadata_Reference/
 Categories:
   - Security
 License: Apache-2.0
@@ -8,15 +5,12 @@ AuthorName: norsehorse-dev
 SourceCode: https://github.com/norsehorse-dev/QuorumPonyAndroid
 IssueTracker: https://github.com/norsehorse-dev/QuorumPonyAndroid/issues
 
-AutoName: QuorumPony
-
 RepoType: git
 Repo: https://github.com/norsehorse-dev/QuorumPonyAndroid.git
 
 Builds:
   - versionName: '1.0'
     versionCode: 1
-    # Pin to a full commit hash or tag — never a branch.
     commit: v1.0
     subdir: app
     gradle:
