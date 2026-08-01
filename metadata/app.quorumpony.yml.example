@@ -5,6 +5,8 @@ AuthorName: norsehorse-dev
 SourceCode: https://github.com/norsehorse-dev/QuorumPonyAndroid
 IssueTracker: https://github.com/norsehorse-dev/QuorumPonyAndroid/issues
 
+AutoName: QuorumPony
+
 RepoType: git
 Repo: https://github.com/norsehorse-dev/QuorumPonyAndroid.git
 

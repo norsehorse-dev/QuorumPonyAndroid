@@ -10,9 +10,17 @@ plugins {
     alias(libs.plugins.kotlin.jvm)
 }
 
+// No java toolchain block: F-Droid's build servers don't allow Gradle
+// toolchain auto-provisioning. Target 17 bytecode with whatever JDK runs
+// Gradle instead.
 java {
-    toolchain {
-        languageVersion.set(JavaLanguageVersion.of(17))
+    sourceCompatibility = JavaVersion.VERSION_17
+    targetCompatibility = JavaVersion.VERSION_17
+}
+
+kotlin {
+    compilerOptions {
+        jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17)
     }
 }
 
