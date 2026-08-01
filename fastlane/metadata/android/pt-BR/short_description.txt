@@ -1,0 +1,1 @@
+Divida um segredo em cartões imprimíveis. Quaisquer K de N o recuperam. Offline.

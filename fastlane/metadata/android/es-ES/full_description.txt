@@ -1,0 +1,5 @@
+QuorumPony divide un secreto — una clave age o GPG, una frase semilla, una contraseña — en N partes usando el esquema de Shamir sobre GF(2^8). Cualesquiera K partes reconstruyen el secreto; K−1 no revelan nada.
+
+Cada parte se convierte en una tarjeta imprimible con un código QR y un código para teclear a mano. Exporta todas las tarjetas como PDF, imprímelas y entrégalas a personas o lugares de confianza.
+
+Totalmente sin conexión: sin permiso de red, sin análisis, sin cuentas. El núcleo criptográfico es de código abierto y está verificado byte a byte contra vectores de prueba compartidos con la app de iOS y una implementación de referencia en Python.

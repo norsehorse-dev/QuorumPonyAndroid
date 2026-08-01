@@ -1,0 +1,19 @@
+# Gradle
+.gradle/
+.kotlin/
+build/
+*/build/
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+local.properties
+captures/
+
+# Signing — never commit keys
+*.jks
+*.keystore
+keystore.properties
+
+# OS
+.DS_Store

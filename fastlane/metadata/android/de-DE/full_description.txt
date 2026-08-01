@@ -1,0 +1,5 @@
+QuorumPony teilt ein Geheimnis — einen age- oder GPG-Schlüssel, eine Seed-Phrase, ein Passwort — mit Shamirs Secret Sharing über GF(2^8) in N Anteile. Beliebige K Anteile rekonstruieren das Geheimnis; K−1 verraten nichts.
+
+Jeder Anteil wird zu einer druckbaren Karte mit QR-Code und einem von Hand eintippbaren Code. Alle Karten als PDF exportieren, ausdrucken und an vertrauenswürdige Personen oder Orte verteilen.
+
+Vollständig offline: keine Netzwerkberechtigung, keine Analyse, keine Konten. Der kryptografische Kern ist quelloffen und Byte für Byte gegen plattformübergreifende Testvektoren geprüft.

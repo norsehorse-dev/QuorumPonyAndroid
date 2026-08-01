@@ -1,0 +1,1 @@
+Divide un secreto en tarjetas imprimibles. K de N lo recuperan. Sin conexión.

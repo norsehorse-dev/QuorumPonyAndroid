@@ -1,0 +1,1 @@
+Teilt ein Geheimnis in druckbare Karten. Beliebige K von N stellen es wieder her.

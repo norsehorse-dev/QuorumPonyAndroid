@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark, no action bar; Compose draws everything. -->
+    <style name="Theme.QuorumPony" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">#14161D</item>
+        <item name="android:statusBarColor">#14161D</item>
+        <item name="android:navigationBarColor">#14161D</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

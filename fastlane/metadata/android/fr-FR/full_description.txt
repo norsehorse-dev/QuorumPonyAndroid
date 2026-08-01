@@ -1,0 +1,5 @@
+QuorumPony divise un secret — une clé age ou GPG, une phrase de récupération, un mot de passe — en N parts grâce au partage de secret de Shamir sur GF(2^8). N'importe quelles K parts reconstruisent le secret ; K−1 ne révèlent rien.
+
+Chaque part devient une carte imprimable avec un code QR et un code saisissable à la main. Exportez toutes les cartes en PDF, imprimez-les et confiez-les à des personnes ou lieux de confiance.
+
+Entièrement hors ligne : aucune permission réseau, aucune analyse, aucun compte. Le cœur cryptographique est open source et vérifié octet par octet contre des vecteurs de test partagés avec l'app iOS et une implémentation de référence en Python.

@@ -1,0 +1,1 @@
+Divise un secret en cartes imprimables. K parmi N le restaurent. Hors ligne.

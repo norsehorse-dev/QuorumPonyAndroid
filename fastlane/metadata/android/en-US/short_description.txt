@@ -1,0 +1,1 @@
+Split a secret into printable cards. Any K of N recover it. Fully offline.
