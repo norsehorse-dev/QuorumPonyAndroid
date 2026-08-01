@@ -1,7 +1,9 @@
 Categories:
-  - Security
+  - Password & 2FA
 License: Apache-2.0
-AuthorName: norsehorse-dev
+AuthorName: NorseHorse
+AuthorEmail: NorseHorse@norsehor.se
+WebSite: https://quorumpony.app
 SourceCode: https://github.com/norsehorse-dev/QuorumPonyAndroid
 IssueTracker: https://github.com/norsehorse-dev/QuorumPonyAndroid/issues
 
