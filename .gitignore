@@ -17,3 +17,7 @@ keystore.properties
 
 # OS
 .DS_Store
+
+# Signed artifacts staged locally
+*.aab
+*.apk
