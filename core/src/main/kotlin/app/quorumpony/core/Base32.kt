@@ -47,12 +47,24 @@ internal object Base32 {
         return raw.chunked(group).joinToString("-")
     }
 
-    /** Decode a (possibly grouped, possibly lowercase) Crockford string. */
+    /**
+     * Characters that carry no data and are dropped before decoding: the group
+     * hyphen, any whitespace, and what text extractors put in their place. A
+     * code copied out of a PDF viewer arrives with CR/LF line ends, tabs or
+     * no-break spaces, and sometimes a typographic dash or an invisible mark
+     * where the hyphen was. The share checksum still catches a wrong code.
+     */
+    private fun isSeparator(c: Char): Boolean =
+        c == '-' || c.isWhitespace() ||
+            c == '\u00AD' ||              // soft hyphen
+            c in '\u2010'..'\u2015' ||    // hyphen, non-breaking hyphen, dashes
+            c == '\u2212' ||              // minus sign
+            c in '\u200B'..'\u200D' ||    // zero-width space / joiners
+            c == '\u2060' || c == '\uFEFF' // word joiner, BOM
+
+    /** Decode a (possibly grouped, wrapped, lowercase) Crockford string. */
     fun decode(string: String): ByteArray {
-        val normalized = string.uppercase()
-            .replace("-", "")
-            .replace(" ", "")
-            .replace("\n", "")
+        val normalized = string.uppercase().filterNot(::isSeparator)
         var bits = 0
         var nbits = 0
         val out = ArrayList<Byte>()

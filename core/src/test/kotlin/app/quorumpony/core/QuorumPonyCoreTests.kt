@@ -29,6 +29,8 @@ class QuorumPonyCoreTests {
     @Test fun armoredRoundTrip() = CoreChecks.armoredRoundTrip()
     @Test fun armoredIsCaseInsensitiveAndAmbiguityTolerant() =
         CoreChecks.armoredIsCaseInsensitiveAndAmbiguityTolerant()
+    @Test fun armoredIgnoresCopyPasteFiller() =
+        CoreChecks.armoredIgnoresCopyPasteFiller()
     @Test fun qrRoundTrip() = CoreChecks.qrRoundTrip()
     @Test fun endToEndViaArmored() = CoreChecks.endToEndViaArmored()
 }

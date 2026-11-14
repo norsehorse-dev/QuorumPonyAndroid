@@ -132,6 +132,37 @@ object CoreChecks {
         check(restored.rawData.contentEquals(shares[0].rawData)) { "lowercase armored failed" }
     }
 
+    /**
+     * A code copied out of a PDF viewer (or pasted from mail) carries line
+     * breaks and other filler the card never printed. None of it is data.
+     */
+    fun armoredIgnoresCopyPasteFiller() {
+        val shares = Quorum.split(ByteArray(120) { it.toByte() }, 5, 8)
+        val armored = shares[0].armored()
+        val wrapped = armored.chunked(48)
+        val variants = listOf(
+            wrapped.joinToString("\n"),
+            wrapped.joinToString("\r\n"),
+            wrapped.joinToString("\r"),
+            wrapped.joinToString("\t"),
+            wrapped.joinToString("\u00A0"),
+            wrapped.joinToString("\u2028"),
+            "\uFEFF" + wrapped.joinToString("\u200B\r\n") + "\r\n",
+            armored.replace("-", "\u2010"),
+            armored.replace("-", "\u2011"),
+            armored.replace("-", "\u00AD"),
+            armored.replace("-", " "),
+            armored.replace("-", ""),
+        )
+        for ((i, v) in variants.withIndex()) {
+            val restored = Share.parseArmored(v)
+            check(restored.rawData.contentEquals(shares[0].rawData)) { "filler variant $i failed" }
+        }
+        // Real garbage is still rejected.
+        val bad = runCatching { Share.parseArmored(armored.replaceFirst("-", "!")) }
+        check(bad.isFailure) { "invalid character accepted" }
+    }
+
     fun qrRoundTrip() {
         val shares = Quorum.split(ByteArray(20) { it.toByte() }, 2, 4)
         for (s in shares) {
