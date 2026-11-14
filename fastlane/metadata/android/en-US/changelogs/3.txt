@@ -1,0 +1,1 @@
+Fixed: a share code copied out of the PDF and pasted into "Type code" was rejected unless the line breaks were removed by hand. Pasted codes now ignore line breaks, tabs and other filler picked up from PDF viewers and mail apps. The same fix applies to Check a card.
